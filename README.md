@@ -22,7 +22,7 @@ Period: July to September 2026.
 
 ## Data Cleaning
 
-Raw data was messy on purpose. All fixes are in `03_cleaning.sql` and exposed through `_clean` views.
+Raw data was messy on purpose. All fixes are in `03_data_cleaning.sql` and exposed through `_clean` views.
 
 | Stage | Issue | Fix |
 |---|---|---|
@@ -50,7 +50,7 @@ Note: the call and talk time results show a strong link, not proof of cause. Lea
 
 ## Recommendations
 
-- **Coach managers to spend longer on calls.** Aim for 15+ minutes of total talk time per lead.
+- **Coach managers to spend longer on calls.** Investigate high-talk-time call patterns to build qualification scripts—avoiding forced long calls with unqualified leads.
 - **Shift ad budget toward referrals.** Referral leads convert at 4x the rate of ads.
 - **Prioritize Project Gamma** and look into why Alpha deals are small and convert less.
 - **Enforce task follow-up.** A third of tasks are never done, so add reminders or reviews.
