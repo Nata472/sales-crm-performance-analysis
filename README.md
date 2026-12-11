@@ -6,6 +6,12 @@ An end-to-end data analysis project: synthetic CRM data generated, profiled, cle
 
 **Tools:** PostgreSQL, SQL, Power BI
 
+## Dashboard
+
+![Dashboard](sales_crm_dashboard.PNG)
+
+Built in Power BI with 4 KPI cards, 4 charts and a project filter. File: `06_sales_dashboard.pbix`
+
 ## Data
 
 Synthetic CRM data with 4 tables (row counts after cleaning):
@@ -55,11 +61,6 @@ Note: the call and talk time results show a strong link, not proof of cause. Lea
 - **Prioritize Project Gamma** and look into why Alpha deals are small and convert less.
 - **Enforce task follow-up.** A third of tasks are never done, so add reminders or reviews.
 
-## Dashboard
-
-![Dashboard](sales_crm_dashboard.PNG)
-
-Built in Power BI with 4 KPI cards, 4 charts and a project filter. File: `06_sales_dashboard.pbix`
 
 ## Project Structure
 
